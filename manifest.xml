@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  moto-sdm660 local manifest: Moto X4 (payton) on LineageOS 24.0 with kernel 4.19.
+  moto-sdm660 local manifest: Moto X4 (payton) on LineageOS 24.0 with the Android Common Kernel 6.12
+  (a prebuilt shipped by the device tree).
 
   Usage:
     repo init -u https://github.com/LineageOS/android.git -b lineage-24.0 (add git-lfs)
@@ -30,10 +31,10 @@
 
   <!-- Device -->
   <!-- imported from LineageOS/android_device_motorola_payton -->
-  <project path="device/motorola/payton" name="android_device_motorola_payton" remote="moto-sdm660" revision="lineage-24.0" />
+  <project path="device/motorola/payton" name="android_device_motorola_payton" remote="moto-sdm660" revision="lineage-24-k612" />
   <!-- imported from LineageOS/android_device_motorola_msm8998-common,
        renamed to sdm660-common -->
-  <project path="device/motorola/sdm660-common" name="android_device_motorola_sdm660-common" remote="moto-sdm660" revision="lineage-24.0" />
+  <project path="device/motorola/sdm660-common" name="android_device_motorola_sdm660-common" remote="moto-sdm660" revision="lineage-24-k612" />
 
   <!-- Kernel: 4.19.325-cip, based on the official LineageOS sdm660 kernel
        (LineageOS/android_kernel_qcom_sdm660 @ lineage-20) with the payton/Moto
